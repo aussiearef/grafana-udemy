@@ -7,7 +7,7 @@
 # Grafana from Beginner to Advanced
 ## Learn Grafana, Prometheus, Loki, Alloy, and Tempo and become an expert!
 
-![Grafana](https://img-c.udemycdn.com/course/750x422/1473698_386a_11.jpg)
+![Grafana](https://img-c.udemycdn.com/course/750x422/1473698_386a_16.jpg)
 
 This repository belongs to Grafana from Beginner to Advanced [](https://www.udemy.com/course/grafana-graphite-and-statsd-visualize-metrics/?referralCode=F9360D03CB430529BEAD)
 
